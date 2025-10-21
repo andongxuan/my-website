@@ -1,0 +1,485 @@
+{
+  "2024-01-15": {
+    "breakfast": [
+      {
+        "name": "白粥",
+        "description": "香浓白粥，营养易消化",
+        "tags": [
+          "清淡",
+          "推荐"
+        ],
+        "image": "images/dishes/porridge.jpg"
+      },
+      {
+        "name": "小笼包",
+        "description": "鲜肉小笼包，皮薄汁多",
+        "tags": [
+          "推荐",
+          "热门"
+        ],
+        "image": "images/dishes/xiaolongbao.jpg"
+      },
+      {
+        "name": "豆浆",
+        "description": "现磨豆浆，香浓可口",
+        "tags": [
+          "营养"
+        ],
+        "image": "images/dishes/soymilk.jpg"
+      },
+      {
+        "name": "油条",
+        "description": "金黄酥脆，配粥绝佳",
+        "tags": [
+          "传统"
+        ],
+        "image": "images/dishes/youtiao.jpg"
+      }
+    ],
+    "lunch": [
+      {
+        "name": "红烧肉",
+        "description": "肥瘦相间，入口即化",
+        "tags": [
+          "荤菜",
+          "推荐",
+          "热门"
+        ],
+        "image": "images/dishes/hongshaorou.jpg"
+      },
+      {
+        "name": "清炒小白菜",
+        "description": "新鲜小白菜，清爽可口",
+        "tags": [
+          "素菜",
+          "清淡"
+        ],
+        "image": "images/dishes/xiaobaicai.jpg"
+      },
+      {
+        "name": "番茄鸡蛋汤",
+        "description": "酸甜开胃，营养丰富",
+        "tags": [
+          "汤品",
+          "营养"
+        ],
+        "image": "images/dishes/tomato_egg_soup.jpg"
+      },
+      {
+        "name": "白米饭",
+        "description": "优质大米，粒粒饱满",
+        "tags": [
+          "主食"
+        ],
+        "image": "images/dishes/rice.jpg"
+      },
+      {
+        "name": "宫保鸡丁",
+        "description": "鸡肉嫩滑，花生香脆",
+        "tags": [
+          "荤菜",
+          "辣"
+        ],
+        "image": "images/dishes/gongbao_chicken.jpg"
+      }
+    ],
+    "dinner": [
+      {
+        "name": "蒸蛋羹",
+        "description": "嫩滑蛋羹，老少皆宜",
+        "tags": [
+          "清淡",
+          "营养"
+        ],
+        "image": "images/dishes/steamed_egg.jpg"
+      },
+      {
+        "name": "青椒土豆丝",
+        "description": "爽脆土豆丝，家常味道",
+        "tags": [
+          "素菜",
+          "清淡"
+        ],
+        "image": "images/dishes/potato_strips.jpg"
+      },
+      {
+        "name": "紫菜蛋花汤",
+        "description": "清香紫菜，嫩滑蛋花",
+        "tags": [
+          "汤品",
+          "清淡"
+        ],
+        "image": "images/dishes/seaweed_soup.jpg"
+      },
+      {
+        "name": "白米饭",
+        "description": "优质大米，粒粒饱满",
+        "tags": [
+          "主食"
+        ],
+        "image": "images/dishes/rice.jpg"
+      }
+    ]
+  },
+  "2024-01-16": {
+    "breakfast": [
+      {
+        "name": "小米粥",
+        "description": "营养小米粥，养胃佳品",
+        "tags": [
+          "营养",
+          "推荐"
+        ],
+        "image": "images/dishes/millet_porridge.jpg"
+      },
+      {
+        "name": "肉包子",
+        "description": "鲜肉包子，皮薄馅大",
+        "tags": [
+          "荤菜",
+          "推荐"
+        ],
+        "image": "images/dishes/meat_bun.jpg"
+      },
+      {
+        "name": "咸菜",
+        "description": "爽脆咸菜，开胃下饭",
+        "tags": [
+          "小菜"
+        ],
+        "image": "images/dishes/pickles.jpg"
+      }
+    ],
+    "lunch": [
+      {
+        "name": "糖醋里脊",
+        "description": "酸甜可口，外酥内嫩",
+        "tags": [
+          "荤菜",
+          "推荐",
+          "热门"
+        ],
+        "image": "images/dishes/sweet_sour_pork.jpg"
+      },
+      {
+        "name": "蒜蓉菠菜",
+        "description": "蒜香菠菜，营养丰富",
+        "tags": [
+          "素菜",
+          "营养"
+        ],
+        "image": "images/dishes/spinach.jpg"
+      },
+      {
+        "name": "冬瓜排骨汤",
+        "description": "清淡鲜美，营养滋补",
+        "tags": [
+          "汤品",
+          "营养"
+        ],
+        "image": "images/dishes/winter_melon_soup.jpg"
+      },
+      {
+        "name": "白米饭",
+        "description": "优质大米，粒粒饱满",
+        "tags": [
+          "主食"
+        ],
+        "image": "images/dishes/rice.jpg"
+      }
+    ],
+    "dinner": [
+      {
+        "name": "蒸蛋",
+        "description": "嫩滑蒸蛋，营养易消化",
+        "tags": [
+          "清淡",
+          "营养"
+        ],
+        "image": "images/dishes/steamed_egg.jpg"
+      },
+      {
+        "name": "凉拌黄瓜",
+        "description": "爽脆黄瓜，开胃解腻",
+        "tags": [
+          "素菜",
+          "清淡"
+        ],
+        "image": "images/dishes/cucumber_salad.jpg"
+      },
+      {
+        "name": "白米饭",
+        "description": "优质大米，粒粒饱满",
+        "tags": [
+          "主食"
+        ],
+        "image": "images/dishes/rice.jpg"
+      }
+    ]
+  },
+  "2024-01-17": {
+    "breakfast": [
+      {
+        "name": "八宝粥",
+        "description": "营养八宝粥，多种谷物",
+        "tags": [
+          "营养",
+          "推荐"
+        ],
+        "image": "images/dishes/eight_treasure_porridge.jpg"
+      },
+      {
+        "name": "煎蛋",
+        "description": "香嫩煎蛋，营养丰富",
+        "tags": [
+          "荤菜",
+          "营养"
+        ],
+        "image": "images/dishes/fried_egg.jpg"
+      },
+      {
+        "name": "咸菜",
+        "description": "爽脆咸菜，开胃下饭",
+        "tags": [
+          "小菜"
+        ],
+        "image": "images/dishes/pickles.jpg"
+      }
+    ],
+    "lunch": [
+      {
+        "name": "鱼香肉丝",
+        "description": "经典川菜，酸甜微辣",
+        "tags": [
+          "荤菜",
+          "辣",
+          "推荐"
+        ],
+        "image": "images/dishes/fish_fragrant_pork.jpg"
+      },
+      {
+        "name": "清炒豆芽",
+        "description": "爽脆豆芽，清淡可口",
+        "tags": [
+          "素菜",
+          "清淡"
+        ],
+        "image": "images/dishes/bean_sprouts.jpg"
+      },
+      {
+        "name": "玉米排骨汤",
+        "description": "香甜玉米，营养汤品",
+        "tags": [
+          "汤品",
+          "营养"
+        ],
+        "image": "images/dishes/corn_soup.jpg"
+      },
+      {
+        "name": "白米饭",
+        "description": "优质大米，粒粒饱满",
+        "tags": [
+          "主食"
+        ],
+        "image": "images/dishes/rice.jpg"
+      }
+    ],
+    "dinner": [
+      {
+        "name": "蒸蛋羹",
+        "description": "嫩滑蛋羹，老少皆宜",
+        "tags": [
+          "清淡",
+          "营养"
+        ],
+        "image": "images/dishes/steamed_egg.jpg"
+      },
+      {
+        "name": "凉拌萝卜丝",
+        "description": "爽脆萝卜丝，开胃解腻",
+        "tags": [
+          "素菜",
+          "清淡"
+        ],
+        "image": "images/dishes/radish_salad.jpg"
+      },
+      {
+        "name": "白米饭",
+        "description": "优质大米，粒粒饱满",
+        "tags": [
+          "主食"
+        ],
+        "image": "images/dishes/rice.jpg"
+      }
+    ]
+  },
+  "2025-09-29": {
+    "breakfast": [
+      {
+        "id": 1759164557746,
+        "name": "测试菜品",
+        "description": "这是一个测试菜品",
+        "price": 10
+      },
+      {
+        "id": 1759165752701,
+        "name": "白粥",
+        "description": "",
+        "price": 0,
+        "image": null,
+        "tags": [
+          "推荐；辣；海鲜"
+        ],
+        "sort_order": 1
+      },
+      {
+        "id": 1759165756289,
+        "name": "白粥5",
+        "description": "",
+        "price": 0,
+        "image": null,
+        "tags": [],
+        "sort_order": 2
+      },
+      {
+        "id": 1759165758730,
+        "name": "白粥6",
+        "description": "",
+        "price": 0,
+        "image": null,
+        "tags": [],
+        "sort_order": 3
+      }
+    ],
+    "lunch": [
+      {
+        "id": 1759165764267,
+        "name": "白粥5",
+        "description": "",
+        "price": 0,
+        "image": null,
+        "tags": [],
+        "sort_order": 0
+      },
+      {
+        "id": 1759165767029,
+        "name": "白粥5",
+        "description": "",
+        "price": 0,
+        "image": null,
+        "tags": [],
+        "sort_order": 1
+      },
+      {
+        "id": 1759165769218,
+        "name": "白粥",
+        "description": "",
+        "price": 0,
+        "image": null,
+        "tags": [
+          "推荐；辣；海鲜"
+        ],
+        "sort_order": 2
+      }
+    ],
+    "dinner": [
+      {
+        "id": 1759165783694,
+        "name": "白粥",
+        "description": "方法该干啥干啥",
+        "price": 0,
+        "image": "/uploads/dish_1759165783693.jpeg",
+        "tags": [
+          "推荐；辣；海鲜"
+        ],
+        "sort_order": 0
+      }
+    ]
+  },
+  "2025-09-30": {
+    "dinner": [
+      {
+        "id": 1759166268081,
+        "name": "白粥",
+        "description": "",
+        "price": 11,
+        "image": "/uploads/dish_1759166268081.jpeg",
+        "tags": [
+          "推荐；辣；海鲜"
+        ],
+        "sort_order": 0
+      }
+    ]
+  },
+  "2025-09-30": {
+    "breakfast": [
+      {
+        "id": 1759200000001,
+        "name": "营养粥",
+        "description": "小米红枣粥，营养丰富",
+        "price": 5,
+        "image": null,
+        "tags": ["营养", "推荐"],
+        "sort_order": 0
+      },
+      {
+        "id": 1759200000002,
+        "name": "豆沙包",
+        "description": "软糯香甜的豆沙包",
+        "price": 3,
+        "image": null,
+        "tags": ["甜品"],
+        "sort_order": 1
+      }
+    ],
+    "lunch": [
+      {
+        "id": 1759200000003,
+        "name": "宫保鸡丁",
+        "description": "经典川菜，鸡肉嫩滑",
+        "price": 18,
+        "image": null,
+        "tags": ["荤菜", "辣", "推荐"],
+        "sort_order": 0
+      },
+      {
+        "id": 1759200000004,
+        "name": "清炒时蔬",
+        "description": "新鲜蔬菜，清爽可口",
+        "price": 8,
+        "image": null,
+        "tags": ["素菜", "清淡"],
+        "sort_order": 1
+      },
+      {
+        "id": 1759200000005,
+        "name": "紫菜蛋花汤",
+        "description": "清香紫菜汤",
+        "price": 5,
+        "image": null,
+        "tags": ["汤品"],
+        "sort_order": 2
+      }
+    ],
+    "dinner": [
+      {
+        "id": 1759200000006,
+        "name": "蒸蛋羹",
+        "description": "嫩滑蒸蛋，老少皆宜",
+        "price": 8,
+        "image": null,
+        "tags": ["清淡", "营养"],
+        "sort_order": 0
+      },
+      {
+        "id": 1759200000007,
+        "name": "青椒土豆丝",
+        "description": "家常菜，爽脆可口",
+        "price": 6,
+        "image": null,
+        "tags": ["素菜"],
+        "sort_order": 1
+      }
+    ]
+  }
+}
